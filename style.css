@@ -1,0 +1,345 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Space+Grotesk:wght@400;700&display=swap');
+
+/* Apply base styles */
+body {
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #131118; /* Equivalent to bg-[#131118] */
+    color: #ffffff; /* Default text color for the body */
+}
+
+/* Header styles */
+header {
+    /* Tailwind classes in index.html handle most of this: bg-white shadow-md */
+    /* Additional custom styles if needed */
+}
+
+header .text-2xl.font-bold.text-blue-600 {
+    font-family: 'Space Grotesk', sans-serif;
+    /* Tailwind's text-blue-600 is #2563EB. If a different blue is needed, specify here */
+}
+
+header nav a {
+    /* Tailwind: text-gray-600 hover:text-blue-600 */
+    /* Custom styles if needed for specific font or other properties */
+}
+
+header button {
+    /* Tailwind: bg-blue-600 text-white px-4 py-2 rounded-full hover:bg-blue-700 */
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Main content sections */
+
+/* Hero Section */
+.hero-section { /* Custom class to be added to the hero section in HTML for background image */
+    background-image: url('https://placehold.co/1920x1080/131118/FFFFFF?text=Hero+Background'); /* Replace with actual image path */
+    background-size: cover;
+    background-position: center;
+    /* Tailwind handles text color (text-white) and padding (py-20) */
+}
+
+.hero-section h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    /* Tailwind: text-5xl font-bold mb-4 */
+}
+
+.hero-section p {
+    /* Tailwind: text-xl mb-8 */
+}
+
+.hero-section button {
+    /* Tailwind: bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-200 */
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Servizi AI all'avanguardia Section */
+/* Tailwind: py-16 bg-gray-50 (bg-gray-50 is #F9FAFB - light background) */
+/* Text inside this section will need to be dark for contrast if bg-gray-50 is used */
+/* If the design implies a dark theme for this section as well, remove bg-gray-50 and adjust text colors */
+
+section.bg-gray-50 h2, section.py-16:not(.bg-blue-600):not(.bg-gray-50) h2 { /* Targeting section titles */
+    font-family: 'Space Grotesk', sans-serif;
+    color: #374151; /* Default dark gray for titles on light backgrounds */
+}
+
+section.bg-gray-50 .bg-white { /* Cards on light background */
+    /* Tailwind handles styling: p-6 rounded-lg shadow-lg */
+}
+
+section.bg-gray-50 .bg-white h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #1F2937; /* Darker text for card titles */
+}
+
+section.bg-gray-50 .bg-white p {
+    color: #4B5563; /* Medium gray for card text */
+}
+
+section.bg-gray-50 .text-blue-600 {
+    /* Tailwind: text-blue-600 is #2563EB */
+}
+
+
+/* Portfolio: Progetti innovativi Section */
+/* Tailwind: py-16 (implies default body background #131118) */
+section.py-16:not(.bg-blue-600):not(.bg-gray-50) h2 { /* Targeting section title on dark background */
+    font-family: 'Space Grotesk', sans-serif;
+    color: #ffffff; /* White text for titles on dark backgrounds */
+}
+
+section.py-16 .bg-white { /* Cards in this section */
+    /* These cards are on a dark background per body style, so bg-white is correct for the cards themselves */
+    /* Tailwind: rounded-lg shadow-lg overflow-hidden */
+}
+
+section.py-16 .bg-white h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #1F2937; /* Dark text for card titles (inside white card) */
+}
+
+section.py-16 .bg-white p {
+    color: #4B5563; /* Medium gray for card text (inside white card) */
+}
+
+section.py-16 .bg-white a {
+    /* Tailwind: text-blue-600 hover:underline */
+}
+
+/* Il nostro team di esperti Section */
+/* Tailwind: py-16 bg-gray-50 (light background) */
+/* Styles for h2, cards, h3, p are similar to "Servizi AI" section with bg-gray-50 */
+section.bg-gray-50 img.rounded-full { /* Team member images */
+    border: 3px solid #2563EB; /* Example border, adjust as needed */
+}
+
+
+/* Tecnologie che utilizziamo Section */
+/* Tailwind: py-16 (implies default body background #131118) */
+/* Styles for h2 are similar to "Portfolio" section on dark background */
+.tech-logos-container img { /* Custom class for the container of logos if needed */
+    /* Tailwind: h-12 */
+    filter: grayscale(100%) brightness(300%); /* Example: make placeholder logos white/bright on dark bg */
+    /* Adjust if using actual color logos that need specific treatment on dark bg */
+}
+
+/* Call to Action Section (Inizia a trasformare...) */
+/* Tailwind: bg-blue-600 text-white py-20 */
+section.bg-blue-600 h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    /* Tailwind: text-3xl font-bold mb-4 */
+    color: #ffffff; /* Ensure title is white on blue background */
+}
+
+section.bg-blue-600 p {
+    /* Tailwind: text-xl mb-8 */
+    color: #ffffff; /* Ensure text is white on blue background */
+}
+
+section.bg-blue-600 button {
+    /* Tailwind: bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-200 */
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+
+/* Footer Styles */
+footer.bg-gray-800 { /* bg-gray-800 is #1F2937 */
+    /* Tailwind: text-white py-12 */
+}
+
+footer h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    /* Tailwind: text-xl font-semibold mb-4 */
+    color: #ffffff;
+}
+
+footer a {
+    /* Tailwind: text-gray-400 hover:text-white */
+}
+
+footer .text-gray-500 { /* Copyright text */
+    /* Tailwind: text-gray-500 is #6B7280 */
+}
+
+/* Add a class to body or a wrapper if you want to ensure full height for sticky footer if content is short */
+/* html, body { height: 100%; } */
+/* body { display: flex; flex-direction: column; } */
+/* main { flex: 1 0 auto; } */
+/* footer { flex-shrink: 0; } */
+
+
+/* Responsive adjustments - Tailwind handles most of this with prefixes (md:, lg:, etc.) */
+/* Add custom media queries if specific non-Tailwind overrides are needed */
+
+/* Example of a custom media query if needed */
+/* @media (max-width: 768px) { */
+    /* header nav { */
+        /* display: none; */ /* Or stack them, or use a burger menu (JS needed) */
+    /* } */
+/* } */
+
+/* Ensure Font Awesome icons are styled correctly if not covered by Tailwind */
+.fab {
+    /* font-family: "Font Awesome 5 Brands"; /* Ensure correct font family if there are issues */
+}
+
+.fas {
+    /* font-family: "Font Awesome 5 Free"; /* Ensure correct font family if there are issues */
+    /* font-weight: 900; /* For solid icons */
+}
+
+/* General styling for sections that are not blue or light gray (i.e., use the default dark background) */
+section:not(.bg-blue-600):not(.bg-gray-50) {
+    /* This will apply to Portfolio and Tecnologie sections if they don't have specific background classes */
+}
+
+section:not(.bg-blue-600):not(.bg-gray-50) h2 {
+    color: #ffffff; /* Ensure titles are white on the dark background */
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Specific adjustments for cards on dark background if needed beyond Tailwind */
+/* Example: Adding a subtle border to cards on dark background */
+section:not(.bg-blue-600):not(.bg-gray-50) .bg-white.shadow-lg {
+    border: 1px solid #374151; /* Dark gray border for cards on dark bg */
+}
+
+/* Ensure placeholder images are visible on dark backgrounds */
+img[src^="https://via.placeholder.com"], img[src^="https://placehold.co/"] {
+    /* For dark backgrounds, if text in placeholder is dark, it might be hard to see. */
+    /* Consider adding a light background to the placeholder URL if it's an issue, */
+    /* or use CSS to add a background to the img tags themselves if they are problematic. */
+    /* background-color: #ccc; */ /* Example: light gray background for placeholders */
+}
+
+/* Override default blue for links in dark sections if needed to match a specific design */
+section:not(.bg-blue-600):not(.bg-gray-50) a:not(button a) { /* Target text links, not button links */
+    /* color: #60A5FA; */ /* A lighter blue, for example */
+    /* text-decoration: underline; */
+}
+
+/* Ensure icons in "Servizi AI" section are clearly visible on their background */
+/* The class .text-blue-600 is already applied, which should be fine on .bg-white cards. */
+
+/* Final check for text colors on different backgrounds */
+/* On bg-blue-600 (Hero, CTA): text should be white (handled by text-white in HTML) */
+/* On bg-gray-50 (Servizi, Team): text on cards should be dark (e.g. text-gray-600, text-xl font-semibold) */
+/* On default #131118 (Portfolio, Tecnologie): text on cards should be dark (cards are bg-white) */
+/* Section titles on default #131118 should be white (added rule for this) */
+
+/* Make sure the body background is applied correctly. */
+/* Tailwind usually is added last, so this might be overridden by Tailwind's bg-gray-100 in the body tag. */
+/* It is better to set the dark background in the HTML body tag using Tailwind: <body class="bg-[#131118]"> */
+/* For now, I'll keep the CSS rule, but it's best practice to align this with Tailwind in HTML. */
+/* If Tailwind's CDN link in index.html is before style.css, this body background should apply. */
+/* If style.css is before Tailwind CDN, Tailwind will override it. */
+/* Let's assume style.css is loaded AFTER Tailwind or that the body class will be updated in index.html */
+
+body {
+    background-color: #131118 !important; /* Use !important if Tailwind's default bg-gray-100 is overriding */
+    color: #E5E7EB; /* A light gray for default text on dark background, adjust as needed */
+}
+
+/* Re-confirming text colors for sections with light backgrounds (bg-gray-50) */
+section.bg-gray-50 {
+    color: #1F2937; /* Default text color for sections with light background */
+}
+section.bg-gray-50 h2 {
+    color: #1F2937; /* Titles in light sections */
+}
+/* Cards within light sections (bg-white) will have their own text colors set by Tailwind or specific rules above */
+
+/* Re-confirming text colors for sections with dark backgrounds (default body or other dark BGs) */
+section:not(.bg-blue-600):not(.bg-gray-50) {
+    color: #E5E7EB; /* Default text for dark sections */
+}
+section:not(.bg-blue-600):not(.bg-gray-50) h2 {
+    color: #FFFFFF; /* Titles in dark sections */
+}
+
+/* Header specific text colors if it remains bg-white */
+header.bg-white nav a {
+    color: #4B5563; /* Gray for nav links on white header */
+}
+header.bg-white nav a:hover {
+    color: #2563EB; /* Blue for hover on white header */
+}
+header.bg-white .text-2xl.font-bold.text-blue-600 {
+    color: #2563EB; /* Blue for logo text on white header */
+}
+
+/* Footer specific text colors as it's on bg-gray-800 */
+footer.bg-gray-800 {
+    color: #D1D5DB; /* Default text color for footer */
+}
+footer.bg-gray-800 h3 {
+    color: #FFFFFF;
+}
+footer.bg-gray-800 a {
+    color: #9CA3AF; /* Lighter gray for links */
+}
+footer.bg-gray-800 a:hover {
+    color: #FFFFFF;
+}
+footer.bg-gray-800 .text-gray-500 { /* Copyright */
+    color: #6B7280;
+}
+
+/* Ensure icons are visible in the footer */
+footer.bg-gray-800 .fab {
+    color: #9CA3AF; /* Match link color */
+}
+footer.bg-gray-800 .fab:hover {
+    color: #FFFFFF; /* Match link hover color */
+}
+
+/* Ensure Font Awesome icons in "Servizi AI" section are using the blue color as per HTML */
+section.bg-gray-50 .fa-cogs,
+section.bg-gray-50 .fa-chart-line,
+section.bg-gray-50 .fa-lightbulb {
+    color: #2563EB; /* Tailwind's text-blue-600 */
+}
+
+/* Add this class to the technology image container in index.html for better styling control */
+.tech-logos-container img {
+    filter: brightness(0) invert(1); /* This will make black parts of image white, and white parts transparent */
+    /* For logos that are not simple black/white, this might need adjustment or different logos. */
+    /* Assuming placeholder logos are black text on transparent/white background. */
+    /* If using actual colorful logos, you might not need a filter or a different one. */
+    /* E.g. for colored logos on dark background, no filter might be best, or slight brightness boost */
+    /* filter: none; */
+}
+
+/* If using placeholder images with text (e.g., via.placeholder.com/100x50?text=Python) */
+/* and the background is dark, the default black text of placeholder might be hard to read. */
+/* The filter above might make the text white. */
+/* Alternatively, for placeholder images, you can sometimes control text/background color in the URL */
+/* e.g. https://via.placeholder.com/100x50/FFFFFF/000000?text=Python (white BG, black text) */
+/* or https://via.placeholder.com/100x50/131118/FFFFFF?text=Python (dark BG, white text) */
+/* It's better to adjust placeholder URLs if they are used for final theming. */
+
+/* For the actual technology logos, it's best to use SVG versions if possible, which can be styled with CSS `fill` property. */
+/* Or use PNGs with transparent backgrounds that look good on the chosen background color. */
+
+/* Let's ensure the body takes the full viewport height if content is too short, pushing footer down */
+/* This is a common layout pattern. */
+/*
+html {
+    height: 100%;
+}
+body {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex-grow: 1;
+}
+*/
+/* Tailwind often handles this well with its layout utilities if structured correctly. */
+/* The current structure should be fine without explicit flex on body for sticky footer. */
+
+/* One final pass on fonts */
+h1, h2, h3, h4, h5, h6, header .text-2xl.font-bold, header button, .hero-section button, section.bg-blue-600 button {
+    font-family: 'Space Grotesk', 'Noto Sans', sans-serif; /* Space Grotesk for headings and key buttons */
+}
