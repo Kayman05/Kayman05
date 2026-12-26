@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Ayman Garaoui, co-founder di SafeDesk, AI per la sicurezza in cantiere">
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.n{font:800 48px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f8fafc}.t{font-size:21px;fill:#a7f3d0}.c{font-size:14px;fill:#e2e8f0}.k{font-size:13px;fill:#64748b}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}.scan{animation:s 7s linear infinite}@keyframes s{from{transform:translateX(-260px)}to{transform:translateX(900px)}}
+@media (prefers-reduced-motion:reduce){.p,.blink,.scan{animation:none}}</style>
+<defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#16233a"/></pattern>
+<linearGradient id="l"><stop offset="0" stop-color="#34d399" stop-opacity="0"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient><clipPath id="f"><rect width="900" height="280" rx="16"/></clipPath></defs>
+<g clip-path="url(#f)"><rect width="900" height="280" fill="#0b1220"/><rect width="900" height="280" fill="url(#g)"/><rect class="scan" y="0" width="260" height="3" fill="url(#l)"/></g>
+<text class="m k" x="48" y="54">~/kayman05 $ whoami</text>
+<text class="n" x="48" y="115">Ayman Garaoui</text>
+<clipPath id="c0"><rect x="48" y="150" height="34" width="277.2"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.1500;0.2833;0.3233;1.0000" values="0;277.2;277.2;0;0"/></rect></clipPath>
+<text class="m t" x="48" y="174" textLength="277.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Co-founder di SafeDesk</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333" values="1;0"/>
+<rect class="blink" y="155" width="10" height="23" fill="#34d399" x="328.2"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.1500;0.2833;0.3233;1.0000" values="51;328.2;328.2;51;51"/></rect></g>
+<clipPath id="c1"><rect x="48" y="150" height="34" width="0"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4833;0.6167;0.6567;1.0000" values="0;0;390.6;390.6;0;0"/></rect></clipPath>
+<text class="m t" x="48" y="174" textLength="390.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">AI per la sicurezza in cantiere</text>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.6667" values="0;1;0"/>
+<rect class="blink" y="155" width="10" height="23" fill="#34d399" x="48"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4833;0.6167;0.6567;1.0000" values="51;51;441.6;441.6;51;51"/></rect></g>
+<clipPath id="c2"><rect x="48" y="150" height="34" width="0"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8167;0.9500;0.9950;1.0000" values="0;0;491.4;491.4;0;0"/></rect></clipPath>
+<text class="m t" x="48" y="174" textLength="491.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">React · TypeScript · Supabase · FastAPI</text>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667" values="0;1"/>
+<rect class="blink" y="155" width="10" height="23" fill="#34d399" x="48"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8167;0.9500;0.9950;1.0000" values="51;51;542.4;542.4;51;51"/></rect></g>
+<g transform="translate(48,214)"><rect width="134" height="36" rx="18" fill="#111c2e" stroke="#24344f"/><circle class="p" style="animation-delay:0.0s" cx="22" cy="18" r="5" fill="#34d399"/><text class="m c" x="38" y="23">SafeDesk</text></g>
+<g transform="translate(198,214)"><rect width="134" height="36" rx="18" fill="#111c2e" stroke="#24344f"/><circle class="p" style="animation-delay:0.5s" cx="22" cy="18" r="5" fill="#60a5fa"/><text class="m c" x="38" y="23">GestAI</text></g>
+<g transform="translate(348,214)"><rect width="134" height="36" rx="18" fill="#111c2e" stroke="#24344f"/><circle class="p" style="animation-delay:1.0s" cx="22" cy="18" r="5" fill="#fbbf24"/><text class="m c" x="38" y="23">TaskFlow</text></g>
+<g transform="translate(498,214)"><rect width="134" height="36" rx="18" fill="#111c2e" stroke="#24344f"/><circle class="p" style="animation-delay:1.5s" cx="22" cy="18" r="5" fill="#f87171"/><text class="m c" x="38" y="23">SafeDev</text></g>
+</svg>
