@@ -1,8 +1,8 @@
-<p align="center"><img src="./assets/banner.svg" alt="Ayman Garaoui, co-founder di SafeDesk" width="100%"></p>
+<p align="center"><img src="./assets/banner.svg" alt="Ayman Garaouy, co-founder di SafeDesk" width="100%"></p>
 
 **Co-founder di [SafeDesk](https://safedesk.it)**, la piattaforma AI per la sicurezza in cantiere: documenti, verbali, imprese, lavoratori, mezzi e scadenze.
 
-Costruisco prodotti web che partono da problemi reali, dal frontend al database. Base in Emilia-Romagna.
+Costruisco prodotti web che partono da problemi reali, dal frontend al database.
 
 ## A cosa lavoro
 
