@@ -7,18 +7,18 @@
 <g clip-path="url(#f)"><rect width="900" height="280" fill="#0b1220"/><rect width="900" height="280" fill="url(#g)"/><rect class="scan" y="0" width="260" height="3" fill="url(#l)"/></g>
 <text class="m k" x="48" y="54">~/kayman05 $ whoami</text>
 <text class="n" x="48" y="115">Ayman Garaouy</text>
-<clipPath id="c0"><rect x="48" y="150" height="34" width="277.2"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.1500;0.2833;0.3233;1.0000" values="0;277.2;277.2;0;0"/></rect></clipPath>
-<text class="m t" x="48" y="174" textLength="277.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Co-founder di SafeDesk</text>
+<clipPath id="c0"><rect x="48" y="150" height="34" width="516.6"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.1500;0.2833;0.3233;1.0000" values="0;516.6;516.6;0;0"/></rect></clipPath>
+<text class="m t" x="48" y="174" textLength="516.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Co-founder SafeDesk · AI Architect GestAI</text>
 <g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333" values="1;0"/>
-<rect class="blink" y="155" width="10" height="23" fill="#34d399" x="328.2"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.1500;0.2833;0.3233;1.0000" values="51;328.2;328.2;51;51"/></rect></g>
+<rect class="blink" y="155" width="10" height="23" fill="#34d399" x="567.6"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.1500;0.2833;0.3233;1.0000" values="51;567.6;567.6;51;51"/></rect></g>
 <clipPath id="c1"><rect x="48" y="150" height="34" width="0"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4833;0.6167;0.6567;1.0000" values="0;0;390.6;390.6;0;0"/></rect></clipPath>
 <text class="m t" x="48" y="174" textLength="390.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">AI per la sicurezza in cantiere</text>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.6667" values="0;1;0"/>
 <rect class="blink" y="155" width="10" height="23" fill="#34d399" x="48"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4833;0.6167;0.6567;1.0000" values="51;51;441.6;441.6;51;51"/></rect></g>
-<clipPath id="c2"><rect x="48" y="150" height="34" width="0"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8167;0.9500;0.9950;1.0000" values="0;0;491.4;491.4;0;0"/></rect></clipPath>
-<text class="m t" x="48" y="174" textLength="491.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">React · TypeScript · Supabase · FastAPI</text>
+<clipPath id="c2"><rect x="48" y="150" height="34" width="0"><animate attributeName="width" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8167;0.9500;0.9950;1.0000" values="0;0;478.8;478.8;0;0"/></rect></clipPath>
+<text class="m t" x="48" y="174" textLength="478.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">LLM · vLLM · Whisper · FastAPI · React</text>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667" values="0;1"/>
-<rect class="blink" y="155" width="10" height="23" fill="#34d399" x="48"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8167;0.9500;0.9950;1.0000" values="51;51;542.4;542.4;51;51"/></rect></g>
+<rect class="blink" y="155" width="10" height="23" fill="#34d399" x="48"><animate attributeName="x" dur="12.0s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8167;0.9500;0.9950;1.0000" values="51;51;529.8;529.8;51;51"/></rect></g>
 <g transform="translate(48,214)"><rect width="134" height="36" rx="18" fill="#111c2e" stroke="#24344f"/><circle class="p" style="animation-delay:0.0s" cx="22" cy="18" r="5" fill="#34d399"/><text class="m c" x="38" y="23">SafeDesk</text></g>
 <g transform="translate(198,214)"><rect width="134" height="36" rx="18" fill="#111c2e" stroke="#24344f"/><circle class="p" style="animation-delay:0.5s" cx="22" cy="18" r="5" fill="#60a5fa"/><text class="m c" x="38" y="23">GestAI</text></g>
 <g transform="translate(348,214)"><rect width="134" height="36" rx="18" fill="#111c2e" stroke="#24344f"/><circle class="p" style="animation-delay:1.0s" cx="22" cy="18" r="5" fill="#fbbf24"/><text class="m c" x="38" y="23">TaskFlow</text></g>

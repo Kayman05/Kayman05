@@ -1,6 +1,8 @@
 <p align="center"><img src="./assets/banner.svg" alt="Ayman Garaouy, co-founder di SafeDesk" width="100%"></p>
 
-**Co-founder di [SafeDesk](https://safedesk.it)**, la piattaforma AI per la sicurezza in cantiere: documenti, verbali, imprese, lavoratori, mezzi e scadenze.
+**Co-founder di [SafeDesk](https://safedesk.it)** e **AI Architect di GestAI**.
+
+SafeDesk è la piattaforma AI per la sicurezza in cantiere: documenti, verbali, imprese, lavoratori, mezzi e scadenze.
 
 Costruisco prodotti web che partono da problemi reali, dal frontend al database.
 
@@ -11,9 +13,17 @@ Costruisco prodotti web che partono da problemi reali, dal frontend al database.
 | **[SafeDesk](https://safedesk.it)** | SaaS B2B per la gestione documentale HSE nell'edilizia, costruito attorno al D.Lgs. 81/08 | AI, web e app mobile |
 | **SafeDev** | Sito del reparto tech di SafeDesk, con un percorso 3D guidato dallo scroll | React, TypeScript, Three.js, GSAP |
 | **TaskFlow** | Gestione task per team: board, calendario, ruoli e sincronizzazione in tempo reale | React, TypeScript, Supabase (RLS) |
-| **GestAI** | Gestionale per studi di psicologia e psicoterapia | FastAPI, Supabase |
+| **GestAI** | Gestionale per studi di psicologia e psicoterapia, con assistente clinico AI. Ruolo: AI Architect | FastAPI, Supabase, vLLM, Whisper |
 
 ## Stack
+
+**AI e LLM**
+
+![vLLM](https://img.shields.io/badge/vLLM-5B21B6?style=for-the-badge&logo=vllm&logoColor=white) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white) ![pyannote](https://img.shields.io/badge/pyannote-334155?style=for-the-badge&logo=python&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![LLM fine-tuning](https://img.shields.io/badge/LLM_fine--tuning-B91C1C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Automazione e infrastruttura**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS_EC2-232F3E?style=for-the-badge&logo=amazonec2&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 **Frontend**
 
