@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" alt="Ayman Garaouy, co-founder di SafeDesk" width="100%"></p>
+<p align="center"><img src="./assets/terminal.svg" alt="Ayman Garaouy, co-founder di SafeDesk" width="100%"></p>
 
 **Co-founder di [SafeDesk](https://safedesk.it)** e **AI Architect di GestAI**.
 
