@@ -15,6 +15,7 @@ Costruisco prodotti web che partono da problemi reali, dal frontend al database.
 ## Stack
 
 **Frontend:** TypeScript · React · Next.js · Vite · Tailwind CSS · Three.js · GSAP
+
 **Backend e dati:** Supabase · PostgreSQL
 
 ## Contatti
