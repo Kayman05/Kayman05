@@ -1,4 +1,4 @@
-# Ciao, sono Ayman Garaoui 👋
+# Ciao, sono Ayman Garaouy 👋
 
 **Co-founder di [SafeDesk](https://safedesk.it)**, la piattaforma AI per la sicurezza in cantiere: documenti, verbali, imprese, lavoratori, mezzi e scadenze.
 
